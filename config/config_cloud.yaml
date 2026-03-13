@@ -1,0 +1,29 @@
+# PII Detection POC Configuration
+
+# Azure AI Vision (Computer Vision Read API) — OCR
+# Authentication: Microsoft Entra ID (DefaultAzureCredential)
+azure_vision:
+  endpoint: "https://amore-computervision.cognitiveservices.azure.com/"
+
+# Azure AI Language Service — PII Detection
+# Authentication: Microsoft Entra ID (DefaultAzureCredential)
+azure_pii_detection:
+  azure_endpoint: "https://odyssey-language.cognitiveservices.azure.com/"
+
+  # Confidence threshold for PII detection (0.0 - 1.0)
+  confidence_threshold: 0.7
+
+  # Categories to exclude from detection (prone to false positives)
+  exclude_categories:
+    - "PersonType"
+    - "Organization"
+
+  # Whitelist — exact terms and regex patterns that should NOT be treated as PII
+  whitelist:
+    exact:
+      - "ISOVALERIC ALDEHYDE"
+      - "ISOVALERALDEHYDE"
+      - "3-METHYLBUTANAL"
+    patterns:
+      - "^\\d{2,6}-\\d{2}-\\d$"    # CAS Registry Number (e.g. 590-86-3)
+      - "^\\d{4,5}$"              # FEMA numbers (e.g. 2692, 2364)

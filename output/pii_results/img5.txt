@@ -1,0 +1,122 @@
+Cff
+주식회사 고려 에프 앤 에프
+Corea flavors & fragrances Co ., Ltd
+[REDACTED:Address] [REDACTED:URL] TEL [REDACTED:PhoneNumber] FAX [REDACTED:PhoneNumber]
+List of 26 Ingredients Selected by
+SCCNFP of
+BODY WASH PCF-77774
+CUSTOMER
+AMOREPACIFIC
+DOSAGE
+DATE
+[REDACTED:DateTime]
+INGREDIENTS
+DIRECT
+VIA NATURAL
+% ir
+표기여부
+표기여부
+No.
+CAS NO.
+USE %
+TOTAL %
+(a)
+PRODUCT %
+Final
+(Leave on)
+(Rinse off)
+(b)
+(a + b)
+Product
+0.001%
+0.01%
+1
+아밀신남알
+122-40-7
+Never found in nature
+2
+벤질알코몰
+100-51-6
+9.70
+9.70
+3
+신나밀알코올
+104-54-1
+4
+시트랄
+5392-40-5
+5
+유제놀
+97-53-0
+6
+하이드록시시트로넬알
+107-75-5
+Never found in nature
+1
+이소유제놀
+97-54-1
+8
+아밀신나밀알코올
+101-85-9
+Never found in nature
+9
+벤질살리실레이트
+118-58-1
+10
+신남말
+104-55-2
+11
+쿠마린
+91-64-5
+12
+제라니올
+106-24-1
+13
+하이드록시이소헥실3-사이클로
+헥센카복스알데하이드
+31906-04-4
+Never found in nature
+14
+아니스에탄올
+105-13-5
+벤질신나메이트
+103-41-3
+16
+파네솔
+4602-84-0
+17
+부틸페닐메칠프로피오날
+80-54-6
+Never found in nature
+18
+리날룰
+78-70-6
+19
+벤질벤조에이트
+120-51-4
+20
+시트로넬롤
+106-22-9
+21
+헥실신남알
+101-86-0
+Never found in nature
+22
+리모넨
+5989-27-5
+0.03
+0.03
+23
+메칠 2-옥티노에이트
+111-12-6
+Never found in nature
+24
+알파-이소메칠이오논
+127-51-5
+Never found in nature
+25
+참나무이끼추출물
+90028-68-5
+26
+나무이끼추출물
+90028-67-4

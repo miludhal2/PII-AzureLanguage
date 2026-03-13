@@ -1,0 +1,46 @@
+MATERIAL SAFETY DATA SHEET
+according to the Global Harmonized System
+Name of product
+BODY WASH PCF-77774
+[REDACTED:DateTime]
+1. Supplier and product
+1.1. Name of product
+BODY WASH PCF-77774
+1.2 Relevant identified uses of the substance or mixture and uses advised against
+Intended Use Fragrances
+Perfume compound
+1.3 Details of the supplier of the safety data sheet
+Corea flavors &fragrances Co ., Ltd.
+105-2 Sambuk-ri lljuk-myeon
+Company
+Ansung city Gyeonggi-Do.
+KOREA.
+Telephone
+[REDACTED:PhoneNumber]
+Telefax
+[REDACTED:PhoneNumber]
+E-mail address
+[REDACTED:Email]
+2. Hazards identification
+Acute oral toxicity : Category 4
+2.1 Classification of the substance or
+mixture
+Skin corrosion/irritation : Category2
+Serious eye damage/eye irritation : Category2
+2.2 Labelling (Globally Harmonized System)
+Hazard pictograms
+-.
+Signal word
+Warning
+H302 Harmful if swallowed
+Hazard statements
+H315 Causes skin irritation
+H319 Causes serious eye irritation
+Precautionary statements
+P264 Wash .. (hands/face)thoroughly after handling.
+Prevention
+P270 Do not eat, drink or smoke when using this product.
+P280 Wear protective gloves/protective clothing/eye protection/face protection.
+P301+P312 IF SWALLOWED: Call a POISON CENTER or doctor/physician if you feel
+unwell.
+P302+P352 IF ON SKIN:Wash with plenty of soap and water.

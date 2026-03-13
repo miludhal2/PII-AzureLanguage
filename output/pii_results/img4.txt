@@ -1,0 +1,69 @@
+P305+P351+P338 IF IN EYES:Rinse cautiously with water for several minutes.Remove
+contact lenses,if present and easy to do.Continue rinsing.
+Response
+P321 Specific treatment((see supplemental first aid instructions on this label).
+P330 Rinse mouth.
+P332+P313 If skin irritation occurs: Get medical advice/attention.
+P337+P313 If eye irritation persists: Get medical advice/attention.
+P362 Take off contaminated clothing and wash before reuse.
+Storage
+no data available
+Disposal
+P501 Dispose of contents/container to an approved waste disposal plant.
+2.3 Other hazards
+Health
+1
+Fire
+no data available
+Reactivity
+no data available
+3. Composition/information on
+ingredients
+MAIN COMPONENTS
+CAS NO.
+FEMA NO.
+EINECS.
+BENZYL ALCOHOL
+100-51-6
+202-859-9
+VANILLIN
+121-33-5
+[REDACTED:PhoneNumber]
+ETHYL MALTOL
+4940-11-8
+225-582-5
+MALTOL
+118-71-8
+2656
+204-271-8
+ISOVALERIC ALDEHYDE
+590-86-3
+2692
+209-691-5
+CAPRIC ACID
+334-48-5
+2364
+4. FIRST-AID MEASURES
+4.1 General advice
+Move the exposed person to fresh air at once.
+Get medical attention if any discomfort continues.
+Flush eyes with water as a precaution.
+Remove contact lenses.
+4.2 In case of eye contact
+Protect unharmed eye.
+Keep eye wide open while rinsing.
+If eye irritation persists, consult a specialist.
+If skin irritation persists, call a physician.
+4.3 In case of skin contact
+If on skin, rinse well with water.
+If on clothes, remove clothes.
+4.4 If inhaled
+If unconscious place in recovery position and seek medical
+advice. If symptoms persist, call a physician.
+Keep respiratory tract clear.
+4.5 If swallowed
+Do not give milk or alcoholic beverages.
+Never give anything by mouth to an unconscious person.
+If symptoms persist, call a physician.
+5. Firefighting measures
+5.1 Extinguishing media
