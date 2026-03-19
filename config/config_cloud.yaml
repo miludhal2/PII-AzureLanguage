@@ -3,12 +3,12 @@
 # Azure AI Vision (Computer Vision Read API) — OCR
 # Authentication: Microsoft Entra ID (DefaultAzureCredential)
 azure_vision:
-  endpoint: "https://amore-computervision.cognitiveservices.azure.com/"
+  endpoint: "Provide the endpoint for your Azure AI Vision resource here"
 
 # Azure AI Language Service — PII Detection
 # Authentication: Microsoft Entra ID (DefaultAzureCredential)
 azure_pii_detection:
-  azure_endpoint: "https://odyssey-language.cognitiveservices.azure.com/"
+  azure_endpoint: "Provide the endpoint for your Azure AI Language resource here"
 
   # Confidence threshold for PII detection (0.0 - 1.0)
   confidence_threshold: 0.7
