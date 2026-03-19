@@ -26,4 +26,4 @@ azure_pii_detection:
       - "3-METHYLBUTANAL"
     patterns:
       - "^\\d{2,6}-\\d{2}-\\d$"    # CAS Registry Number (e.g. 590-86-3)
-      - "^\\d{4,5}$"              # FEMA numbers (e.g. 2692, 2364)
+      - "^\\d{3,7}$"              # FEMA numbers (e.g. 2692, 2364)
